@@ -1,0 +1,502 @@
+[
+  {
+    "original": {
+      "link_id": "339",
+      "start_id": "1177",
+      "end_id": "1268",
+      "distance": "38.238913782227186",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "339",
+      "1127"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "343",
+      "start_id": "1319",
+      "end_id": "1395",
+      "distance": "29.050195166469347",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "343",
+      "1128"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "347",
+      "start_id": "1463",
+      "end_id": "1536",
+      "distance": "51.6241439209855",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "347",
+      "1129"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "335",
+      "start_id": "1026",
+      "end_id": "1099",
+      "distance": "75.24428682057946",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "335",
+      "1130",
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "337",
+      "start_id": "1099",
+      "end_id": "1177",
+      "distance": "39.10334614219458",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "337",
+      "1133"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "387",
+      "start_id": "1208",
+      "end_id": "1129",
+      "distance": "35.27448488453718",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "387",
+      "1134"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "381",
+      "start_id": "1379",
+      "end_id": "1299",
+      "distance": "31.554640746556927",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "381",
+      "1135"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "379",
+      "start_id": "1493",
+      "end_id": "1379",
+      "distance": "49.87173819676932",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "379",
+      "1136",
+      "1137"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "331",
+      "start_id": "1070",
+      "end_id": "1047",
+      "distance": "33.91711975746517",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "331",
+      "1138",
+      "1139"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "389",
+      "start_id": "1129",
+      "end_id": "1070",
+      "distance": "39.51945371469818",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "389",
+      "1140"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "377",
+      "start_id": "1542",
+      "end_id": "1493",
+      "distance": "53.29365778493508",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "377",
+      "1141"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "385",
+      "start_id": "1278",
+      "end_id": "1208",
+      "distance": "29.39317981493984",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "385",
+      "1142"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "329",
+      "start_id": "1482",
+      "end_id": "1514",
+      "distance": "22.76064146874922",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "329",
+      "1143"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "417",
+      "start_id": "1354",
+      "end_id": "1441",
+      "distance": "37.16109393601669",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "417",
+      "1144"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "415",
+      "start_id": "1236",
+      "end_id": "1354",
+      "distance": "46.46531566103087",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "415",
+      "1145",
+      "1146"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "421",
+      "start_id": "1483",
+      "end_id": "1426",
+      "distance": "24.247619312619186",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "421",
+      "1147"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "425",
+      "start_id": "1386",
+      "end_id": "1292",
+      "distance": "37.361593275704664",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "425",
+      "1148"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "427",
+      "start_id": "1292",
+      "end_id": "1183",
+      "distance": "45.71121578538161",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "427",
+      "1149",
+      "1150"
+    ]
+  },
+  {
+    "original": {
+      "link_id": "435",
+      "start_id": "1079",
+      "end_id": "1042",
+      "distance": "51.67703804190787",
+      "rank": "SAA",
+      "r_method": "",
+      "maint_date": "1789344000000",
+      "rt_struct": "7",
+      "route_type": "1",
+      "direction": "1",
+      "width": "99",
+      "vtcl_slope": "99",
+      "lev_diff": "99",
+      "tfc_signal": "1",
+      "tfc_s_type": "1",
+      "brail_tile": "99",
+      "elevator": "99",
+      "roof": "2"
+    },
+    "new_links": [
+      "435",
+      "1151"
+    ]
+  }
+]

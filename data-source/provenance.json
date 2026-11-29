@@ -1,0 +1,16 @@
+{
+  "source": "/Users/morimototakumishin/Desktop/池袋",
+  "files": {
+    "data/boarding_position-notes.md": "f0297e42525d1843e7d62a32c2f9ddd89e4dad3c89e179a5143e32f597750b7a",
+    "data/boarding_position.csv": "c0f4ac90bb5fd833945ab269fce5d5876424a0bfa3d686c849175f48971041f5",
+    "data/estimated_link_splits.json": "12d39f2297f5fa6278b5be55e8fedeaed39614e76fd2b182109e04f116744542",
+    "data/estimated_positions.json": "6be233dd7a303de7eb7085d82bd76c2fb31e8a23ebf4376e12ab63ed7a0ef246",
+    "data/link.csv": "cbae8c5e02b3d2ed3dd0a50ea6dafd063f569b153d12822c4c018fa047cabf9e",
+    "data/node.csv": "8134c1d23cb9d5fd365df26826a6ceaf1f18f5eab31991f361154534014887a4",
+    "ikebukuro-python/data/floor-1.svg": "1594c5c605c9604e65e13f7fc74d0985e1136c9575c95f4d90a1938544dd357b",
+    "ikebukuro-python/data/floor-2.svg": "50bb5a8acee8257849a7408e2a7725a39b13e58530c4dc4cdbd49dbcb23bf758",
+    "ikebukuro-python/data/floor-B1.svg": "9247a25e7c1c510c100ed64f169b27f2e2eb7c857c922854470df87499dfafb5",
+    "池袋駅_階層間接続検証.tsv": "c5c033cf72d01a963c4674add5eb90b6bc53309e76bd658000eb51e006c0a457",
+    "data/boarding_position_updated.csv": "eeca0e70f1bc03042ff45b7b2d186b85abe5fb4fb1f54c78ab874fd5d5745523"
+  }
+}

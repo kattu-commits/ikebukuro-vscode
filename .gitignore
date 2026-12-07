@@ -1,1 +1,5 @@
-X19weWNhY2hlX18vCioucHlbY29kXQoqLnN3cAouKi5zd3AKLkRTX1N0b3JlCg==
+__pycache__/
+*.py[cod]
+*.swp
+.*.swp
+.DS_Store

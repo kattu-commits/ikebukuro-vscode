@@ -33,9 +33,11 @@ class Router:
         self.nodes = {n['node_id']: n for n in data['nodes']}
         self.audit = {a['リンクID']: a for a in data['audit']}
         self.graph = {n: [] for n in self.nodes}
+        self.targets = {}
         for b in data['boarding']:
             if b['node_id'] not in self.nodes:
                 raise ValueError('号車対応に未登録ノードがあります。')
+            self.targets.setdefault((b['track'], b['train_name']), set()).add(b['node_id'])
         for link in data['links']:
             a, b, w = link['start_id'], link['end_id'], float(link['distance'])
             if a not in self.nodes or b not in self.nodes or not math.isfinite(w) or w < 0:
@@ -48,8 +50,7 @@ class Router:
     def route(self, source, track, train_name):
         if source not in self.nodes:
             raise ValueError('出発位置が登録されていません。')
-        targets = {r['node_id'] for r in self.data['boarding']
-                   if r['track'] == track and r['train_name'] == train_name}
+        targets = self.targets.get((track, train_name), set())
         if not targets:
             raise ValueError('到着の路線・番線が登録されていません。')
         best, previous, queue = {source: 0}, {}, [(0, source)]
